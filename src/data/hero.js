@@ -39,7 +39,7 @@ export const heroStats = [
   },
 
   {
-    number: "3+",
+    number: "4+",
     label: "Years Building",
   },
 
