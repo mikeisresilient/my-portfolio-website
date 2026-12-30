@@ -1,5 +1,10 @@
+
 import { motion } from "framer-motion";
-import { FiGithub, FiExternalLink } from "react-icons/fi";
+import {
+  FiGithub,
+  FiExternalLink,
+  FiDownload,
+} from "react-icons/fi";
 
 const ProjectCard = ({ project }) => {
   return (
@@ -68,44 +73,58 @@ const ProjectCard = ({ project }) => {
           ))}
         </div>
 
-        {/* Buttons */}
-        <div className="flex items-center gap-3 pt-2">
-          <a
-            href={project.github}
-            target="_blank"
-            rel="noreferrer"
-            className="
-              flex
-              items-center
-              gap-2
-              rounded-lg
-              border
-              border-slate-300
-              px-4
-              py-2
-              text-sm
-              text-slate-700
-              transition
-              hover:border-blue-500
-              hover:text-blue-600
-              dark:border-slate-700
-              dark:text-slate-300
-              dark:hover:text-white
-            "
-          >
-            <FiGithub />
-            GitHub
-          </a>
+        {/* Project Actions */}
+        <div className="flex flex-wrap items-center gap-3 pt-2">
+          {project.github && (
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noreferrer"
+              className="
+                flex items-center gap-2 rounded-lg border
+                border-slate-300 px-4 py-2 text-sm
+                text-slate-700 transition
+                hover:border-blue-500 hover:text-blue-600
+                dark:border-slate-700 dark:text-slate-300
+                dark:hover:text-white
+              "
+            >
+              <FiGithub />
+              GitHub
+            </a>
+          )}
 
           {project.live && (
             <a
               href={project.live}
               target="_blank"
               rel="noreferrer"
-              className="flex items-center gap-2 rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-blue-700"
+              className="
+                flex items-center gap-2 rounded-lg
+                bg-blue-600 px-4 py-2 text-sm
+                font-medium text-white transition
+                hover:bg-blue-700
+              "
             >
               <FiExternalLink />
               {project.liveButtonText || "Live Demo"}
+            </a>
+          )}
+
+          {project.apk && (
+            <a
+              href={project.apk}
+              target="_blank"
+              rel="noreferrer"
+              className="
+                flex items-center gap-2 rounded-lg
+                bg-emerald-600 px-4 py-2 text-sm
+                font-medium text-white transition
+                hover:bg-emerald-700
+              "
+            >
+              <FiDownload />
+              Download APK
             </a>
           )}
         </div>
