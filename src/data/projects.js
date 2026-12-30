@@ -217,7 +217,7 @@ export const projects = [
 
   {
     id: 7,
-    featured: true,
+    featured: false,
     title: "StockPilot",
     image: stockpilot,
 
