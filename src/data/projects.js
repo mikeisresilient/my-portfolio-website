@@ -1,3 +1,4 @@
+
 import fromZeroHQ from "../assets/projects/fromzerohq.png";
 import tmgreatness from "../assets/projects/tmgreatness.png";
 import littleLemon from "../assets/projects/little-lemon.png";
@@ -10,6 +11,8 @@ import prostoreMobile from "../assets/projects/prostore-mobile.png";
 import chainpulse from "../assets/projects/chainpulse.png";
 import saveflow from "../assets/projects/saveflow.png";
 import flowdesk from "../assets/projects/flowdesk.png";
+import stockpilot from "../assets/projects/stockpilot.png";
+
 
 // Temporary placeholders
 const digitalWill = placeholder;
@@ -47,7 +50,7 @@ export const projects = [
   },
 
   {
-    id: 14,
+    id: 2,
     featured: false,
     title: "FlowDesk",
     image: flowdesk,
@@ -77,7 +80,7 @@ export const projects = [
   },
 
   {
-    id: 2,
+    id: 3,
     featured: false,
     title: "TMGreatness Website",
     image: tmgreatness,
@@ -106,7 +109,7 @@ export const projects = [
   },
 
   {
-    id: 3,
+    id: 4,
     featured: false,
     title: "ProStore Mobile",
     image: prostoreMobile,
@@ -146,7 +149,7 @@ export const projects = [
   },
 
   {
-    id: 4,
+    id: 5,
     featured: false,
     title: "ChainPulse",
     image: chainpulse,
@@ -180,7 +183,7 @@ export const projects = [
   },
 
   {
-    id: 13,
+    id: 6,
     featured: false,
     title: "SaveFlow",
     image: saveflow,
@@ -213,7 +216,48 @@ export const projects = [
   },
 
   {
-    id: 5,
+    id: 7,
+    featured: true,
+    title: "StockPilot",
+    image: stockpilot,
+
+    description:
+      "A multi-business inventory and operations platform built with Laravel and Flutter. It brings product catalogues, stock control, purchasing, sales, contacts, team access and operational reporting into one workspace.",
+
+    challenge:
+      "Build a structured inventory and business management solution with a Laravel REST API and Flutter client, supporting multiple businesses, business-scoped permissions, transactional stock operations and reliable operational workflows.",
+
+    solution:
+      "Developed an API-first platform using Laravel 13, PHP 8.5, PostgreSQL and Flutter. Implemented authentication, business membership and role-based permissions, product management, inventory movements, purchasing, suppliers, customers, sales, team administration and reporting. Built a feature-oriented Flutter client with Riverpod, GoRouter, Dio and secure credential storage. Added automated backend and mobile tests and deployed the API, database and web application to cloud services.",
+
+    technologies: [
+      "Laravel",
+      "PHP",
+      "Laravel Sanctum",
+      "PostgreSQL",
+      "Flutter",
+      "Dart",
+      "Riverpod",
+      "GoRouter",
+      "Dio",
+      "REST API",
+      "Neon",
+      "Render",
+      "Vercel",
+    ],
+
+    github:
+      "https://github.com/mikeisresilient/stockpilot",
+
+    live:
+      "https://stockpilot-web-two.vercel.app",
+
+    apk:
+      "https://github.com/mikeisresilient/stockpilot/releases/download/v1.0.0/app-release.apk",
+  },
+
+  {
+    id: 8,
     featured: false,
     title: "Little Lemon Restaurant",
     image: littleLemon,
@@ -241,7 +285,7 @@ export const projects = [
   },
 
   {
-    id: 6,
+    id: 9,
     featured: false,
     title: "Training Attendance System",
     image: attendance,
@@ -269,7 +313,7 @@ export const projects = [
   },
 
   {
-    id: 7,
+    id: 10,
     featured: false,
     title: "Resilient Staking DApp",
     image: staking,
@@ -297,7 +341,7 @@ export const projects = [
   },
 
   {
-    id: 8,
+    id: 11,
     featured: false,
     title: "Blockchain Assessment",
     image: blockchain,
@@ -324,7 +368,7 @@ export const projects = [
   },
 
   {
-    id: 9,
+    id: 12,
     featured: false,
     title: "Digital Will DApp",
     image: digitalWill,
@@ -351,7 +395,7 @@ export const projects = [
   },
 
   {
-    id: 10,
+    id: 13,
     featured: false,
     title: "Voting DApp",
     image: voting,
@@ -378,7 +422,7 @@ export const projects = [
   },
 
   {
-    id: 11,
+    id: 14,
     featured: false,
     title: "ERC20 Token Contract",
     image: token,
@@ -404,7 +448,7 @@ export const projects = [
   },
 
   {
-    id: 12,
+    id: 15,
     featured: true,
     title: "ProStore Ecommerce",
     image: prostore,
