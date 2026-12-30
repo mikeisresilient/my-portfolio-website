@@ -252,8 +252,10 @@ export const projects = [
     live:
       "https://stockpilot-web-two.vercel.app",
 
+    liveButtonText: "Try Web App",
+
     apk:
-      "https://github.com/mikeisresilient/stockpilot/releases/download/v1.0.0/app-release.apk",
+      "https://github.com/mikeisresilient/stockpilot/releases/latest/download/StockPilot-Android-v1.0.0.apk",
   },
 
   {
